@@ -1,315 +1,524 @@
-<header class="header">
-  <div class="container nav">
-    <a class="logo" href="#home" aria-label="Marshida Internet Services Home">
-      <img src="marshida-logo.png" alt="Marshida Internet Services" class="brand-logo">
+<!-- HEADER -->
+<header class="site-header">
+  <div class="container header-content">
+
+    <a href="#home" class="brand" (click)="closeMenu()">
+      <div class="brand-icon">
+        <span>UT</span>
+      </div>
+
+      <div class="brand-text">
+        <h1>Uptodate</h1>
+        <span>TRADING FZE</span>
+      </div>
     </a>
 
-    <button class="menu-toggle" (click)="menuOpen = !menuOpen" aria-label="Toggle navigation">
-      ☰
+    <nav class="desktop-nav">
+      <a href="#home">Home</a>
+      <a href="#about">About Us</a>
+      <a href="#leadership">Leadership</a>
+      <a href="#products">Products</a>
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <a href="#contact" class="header-btn">Get In Touch</a>
+
+    <button
+      type="button"
+      class="menu-toggle"
+      [class.active]="menuOpen()"
+      (click)="toggleMenu()"
+      [attr.aria-expanded]="menuOpen()"
+      aria-label="Toggle navigation menu">
+
+      <span></span>
+      <span></span>
+      <span></span>
     </button>
 
-    <nav [class.open]="menuOpen">
-      <a href="#home" (click)="menuOpen = true">Home</a>
-      <a href="#about" (click)="menuOpen = true">About</a>
-      <a href="#services" (click)="menuOpen = true">Services</a>
-      <a href="#contact" class="nav-button" (click)="menuOpen = true">Contact Us</a>
+    <nav class="mobile-nav" [class.open]="menuOpen()">
+      <a href="#home" (click)="closeMenu()">Home</a>
+      <a href="#about" (click)="closeMenu()">About Us</a>
+      <a href="#leadership" (click)="closeMenu()">Leadership</a>
+      <a href="#products" (click)="closeMenu()">Products</a>
+      <a href="#services" (click)="closeMenu()">Services</a>
+      <a href="#contact" (click)="closeMenu()">Contact</a>
+      <a href="#contact" class="mobile-contact-btn" (click)="closeMenu()">
+        Get In Touch →
+      </a>
     </nav>
+
   </div>
 </header>
 
-<main>
-  <!-- HERO SECTION -->
-  <section class="hero" id="home">
-    <div class="container hero-content">
-      <div class="hero-text">
-        <span class="eyebrow">WELCOME TO MARSHIDA</span>
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="container hero-content">
 
-        <h1>
-          Your Trusted Partner for
-          <span>Internet & Business Services</span>
-        </h1>
+    <div class="hero-text">
+      <span class="eyebrow">WELCOME TO UPTODATE TRADING FZE</span>
 
-        <p>
-          Professional internet, typing, printing and document
-          support services designed to make your everyday work easier.
-        </p>
+      <h2>
+        Connecting Global Markets.
+        <span>Delivering Quality.</span>
+      </h2>
 
-        <div class="hero-actions">
-          <a href="#services" class="btn primary">Explore Services</a>
-          <a href="#contact" class="btn secondary">Get in Touch</a>
-        </div>
+      <p>
+        Your trusted partner in international trading, connecting
+        businesses with quality textiles, plastic materials and chemicals
+        through reliable global trade solutions.
+      </p>
+
+      <div class="hero-actions">
+        <a href="#products" class="btn btn-primary">Explore Products</a>
+        <a href="#contact" class="btn btn-outline">Contact Us</a>
       </div>
 
-      <div class="hero-visual">
-        <div class="visual-card">
-          <div class="visual-icon">🌐</div>
-
-          <h3>Connected to Your Needs</h3>
-
-          <p>
-            Internet and business support services in one place.
-          </p>
-
-          <div class="visual-line"></div>
-
-          <div class="visual-stats">
-            <div>
-              <strong>Internet</strong>
-              <small>Connectivity</small>
-            </div>
-
-            <div>
-              <strong>Business</strong>
-              <small>Support</small>
-            </div>
-          </div>
+      <div class="hero-highlights">
+        <div>
+          <strong>Global</strong>
+          <span>Trading Network</span>
         </div>
 
-        <div class="floating-circle">M</div>
+        <div>
+          <strong>Quality</strong>
+          <span>Focused Sourcing</span>
+        </div>
+
+        <div>
+          <strong>Trust</strong>
+          <span>Business Relationships</span>
+        </div>
       </div>
     </div>
-  </section>
 
-  <!-- TRUST STRIP -->
-  <section class="trust-strip">
-    <div class="container trust-content">
-      <span>🌐 Internet Services</span>
-      <span>📄 Document Solutions</span>
-      <span>🖨️ Printing & Copying</span>
-      <span>💼 Business Support</span>
-    </div>
-  </section>
-
-  <!-- ABOUT SECTION -->
-  <section class="section about" id="about">
-    <div class="container about-grid">
-      <div class="about-art">
-        <div class="about-art-main">
-          <span>MARSHIDA</span>
-
-          <h2>
-            Making Business<br>
-            Services Simpler.
-          </h2>
-
-          <div class="about-symbol">M</div>
+    <div class="hero-visual">
+      <div class="globe-circle">
+        <div class="globe-content">
+          <span class="globe-icon">🌐</span>
+          <span class="globe-label">GLOBAL TRADE</span>
         </div>
       </div>
+
+      <div class="floating-card card-one">
+        <span>📦</span>
+        <div>
+          <strong>Quality Products</strong>
+          <small>Reliable sourcing</small>
+        </div>
+      </div>
+
+      <div class="floating-card card-two">
+        <span>🚢</span>
+        <div>
+          <strong>Global Connections</strong>
+          <small>International trading</small>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ABOUT US -->
+<section class="section about-section" id="about">
+  <div class="container">
+
+    <div class="section-heading">
+      <span class="eyebrow">WHO WE ARE</span>
+      <h2>About <span>Us</span></h2>
+      <p>
+        Building trusted business relationships through quality products
+        and dependable international trading services.
+      </p>
+    </div>
+
+    <div class="about-content">
 
       <div class="about-text">
-        <span class="eyebrow">ABOUT OUR COMPANY</span>
-
-        <h2>Welcome to Marshida Internet Services</h2>
+        <h3>Your Partner in Global Trading</h3>
 
         <p>
-          Marshida Internet Services aims to provide convenient
-          internet and business support services to individuals
-          and organizations.
+          Uptodate Trading FZE is a trading company based in Hamriyah Free
+          Zone, Sharjah, United Arab Emirates. We focus on international
+          trading and business opportunities across different markets.
         </p>
 
         <p>
-          From document preparation to printing and photocopying,
-          our goal is to make everyday business tasks easier.
+          Our product interests include textiles, plastic materials and
+          chemicals. We aim to connect suppliers and customers through
+          professional service, quality-focused sourcing and reliable
+          business relationships.
         </p>
 
-        <a href="#contact" class="text-link">
-          Contact Our Team →
+        <p>
+          We believe in building long-term partnerships through
+          transparency, commitment and customer satisfaction.
+        </p>
+
+        <div class="about-highlights">
+          <div class="highlight-item">
+            <span class="highlight-icon">✓</span>
+            Quality-focused approach
+          </div>
+
+          <div class="highlight-item">
+            <span class="highlight-icon">✓</span>
+            Reliable business relationships
+          </div>
+
+          <div class="highlight-item">
+            <span class="highlight-icon">✓</span>
+            International trading focus
+          </div>
+
+          <div class="highlight-item">
+            <span class="highlight-icon">✓</span>
+            Customer-oriented service
+          </div>
+        </div>
+      </div>
+
+      <div class="about-visual">
+        <div class="about-visual-content">
+          <span class="visual-icon">🌍</span>
+          <h3>Connecting Global Markets</h3>
+          <p>
+            Delivering Quality. Building Trust.
+          </p>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- LEADERSHIP -->
+    <section class="leadership-section" id="leadership">
+
+      <div class="leadership-heading">
+        <span class="eyebrow">OUR LEADERSHIP</span>
+        <h3>Meet Our <span>Managing Director</span></h3>
+        <p>
+          Guided by leadership, commitment and a vision for trusted
+          international business relationships.
+        </p>
+      </div>
+
+      <div class="leader-card">
+
+        <div class="leader-photo">
+          <img
+            src="owner.jpeg"
+            alt="Dawit Abreha Gebere, Managing Director of Uptodate Trading FZE">
+        </div>
+
+        <div class="leader-details">
+          <span class="leader-label">COMPANY LEADERSHIP</span>
+
+          <h3>Dawit Abreha Gebere</h3>
+
+          <h4>Managing Director</h4>
+
+          <p>
+            As Managing Director of Uptodate Trading FZE, Dawit Abreha
+            Gebere leads the company's business direction and supports
+            its commitment to building reliable international trading
+            relationships.
+          </p>
+
+          <p>
+            His focus is on developing business opportunities,
+            strengthening partnerships and delivering value to customers
+            and business partners.
+          </p>
+
+          <span class="company-label">Uptodate Trading FZE</span>
+        </div>
+
+      </div>
+    </section>
+
+  </div>
+</section>
+
+<!-- PRODUCTS -->
+<section class="section products-section" id="products">
+  <div class="container">
+
+    <div class="section-heading">
+      <span class="eyebrow">WHAT WE TRADE</span>
+      <h2>Our <span>Products</span></h2>
+      <p>
+        Exploring trading opportunities across key industrial and
+        commercial product categories.
+      </p>
+    </div>
+
+    <div class="product-grid">
+
+      <article class="product-card">
+        <span class="product-number">01</span>
+
+        <div class="product-icon textile-icon">🧵</div>
+
+        <h3>Textiles</h3>
+
+        <p>
+          Textile products and materials for different commercial and
+          industrial applications.
+        </p>
+
+        <ul>
+          <li>Textile materials</li>
+          <li>Fabrics</li>
+          <li>Related textile products</li>
+        </ul>
+
+        <a href="#contact">Enquire Now →</a>
+      </article>
+
+      <article class="product-card">
+        <span class="product-number">02</span>
+
+        <div class="product-icon plastic-icon">♻️</div>
+
+        <h3>Plastic Materials</h3>
+
+        <p>
+          Plastic materials for a variety of manufacturing and
+          commercial applications.
+        </p>
+
+        <ul>
+          <li>Plastic raw materials</li>
+          <li>Industrial plastics</li>
+          <li>Related plastic products</li>
+        </ul>
+
+        <a href="#contact">Enquire Now →</a>
+      </article>
+
+      <article class="product-card">
+        <span class="product-number">03</span>
+
+        <div class="product-icon chemical-icon">🧪</div>
+
+        <h3>Chemicals</h3>
+
+        <p>
+          Chemical products and materials for suitable industrial
+          and commercial requirements.
+        </p>
+
+        <ul>
+          <li>Industrial chemicals</li>
+          <li>Chemical materials</li>
+          <li>Related chemical products</li>
+        </ul>
+
+        <a href="#contact">Enquire Now →</a>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="section services-section" id="services">
+  <div class="container">
+
+    <div class="section-heading">
+      <span class="eyebrow">OUR CAPABILITIES</span>
+      <h2>Our <span>Services</span></h2>
+      <p>
+        Supporting business requirements through professional trading
+        and sourcing activities.
+      </p>
+    </div>
+
+    <div class="services-grid">
+
+      <article class="service-card">
+        <span class="service-icon">🌐</span>
+        <h3>International Trading</h3>
+        <p>
+          Connecting buyers and suppliers across international markets.
+        </p>
+      </article>
+
+      <article class="service-card">
+        <span class="service-icon">🔎</span>
+        <h3>Product Sourcing</h3>
+        <p>
+          Identifying products and sourcing opportunities based on
+          business requirements.
+        </p>
+      </article>
+
+      <article class="service-card">
+        <span class="service-icon">🤝</span>
+        <h3>Business Partnerships</h3>
+        <p>
+          Building professional relationships with customers,
+          suppliers and business partners.
+        </p>
+      </article>
+
+      <article class="service-card">
+        <span class="service-icon">📦</span>
+        <h3>Trading Solutions</h3>
+        <p>
+          Supporting product trading requirements with a
+          customer-focused approach.
+        </p>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- CALL TO ACTION -->
+<section class="cta-section">
+  <div class="container cta-content">
+
+    <div>
+      <h2>Looking for a Reliable Trading Partner?</h2>
+      <p>
+        Let's explore business opportunities and build a successful
+        partnership together.
+      </p>
+    </div>
+
+    <a href="#contact" class="btn btn-light">Contact Our Team →</a>
+
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section contact-section" id="contact">
+  <div class="container">
+
+    <div class="section-heading">
+      <span class="eyebrow">GET IN TOUCH</span>
+      <h2>Contact <span>Us</span></h2>
+      <p>
+        Contact Uptodate Trading FZE for business enquiries,
+        product information and trading opportunities.
+      </p>
+    </div>
+
+    <div class="contact-grid">
+
+      <div class="contact-details">
+
+        <div class="contact-card">
+          <div class="contact-icon">📍</div>
+          <div>
+            <h3>Our Address</h3>
+            <p>
+              P2 – Hamriyah Business Centre<br>
+              Hamriyah Free Zone<br>
+              Sharjah, United Arab Emirates
+            </p>
+          </div>
+        </div>
+
+        <div class="contact-card">
+          <div class="contact-icon">📞</div>
+          <div>
+            <h3>Phone</h3>
+            <a href="tel:+971555024099">+971 55 502 4099</a>
+          </div>
+        </div>
+
+        <div class="contact-card">
+          <div class="contact-icon">✉️</div>
+          <div>
+            <h3>Email</h3>
+            <a href="mailto:dawitimporter@yahoo.com">
+              dawitimporter@yahoo.com
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="contact-message">
+        <h3>Let's Discuss Business</h3>
+
+        <p>
+          Whether you are looking for products, exploring sourcing
+          opportunities or interested in a business partnership,
+          we welcome your enquiry.
+        </p>
+
+        <a
+          href="mailto:dawitimporter@yahoo.com?subject=Business%20Enquiry%20-%20Uptodate%20Trading%20FZE"
+          class="btn btn-primary contact-email-btn">
+          Send an Email →
+        </a>
+
+        <a
+          href="https://wa.me/971555024099"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn whatsapp-btn">
+          Chat on WhatsApp
         </a>
       </div>
+
     </div>
-  </section>
-
-  <!-- SERVICES SECTION -->
-  <section class="section services" id="services">
-    <div class="container">
-      <div class="section-heading">
-        <span class="eyebrow">WHAT WE OFFER</span>
-
-        <h2>Our Services</h2>
-
-        <p>
-          Practical solutions for your everyday business needs.
-        </p>
-      </div>
-
-      <div class="service-grid">
-        @for (service of services; track service.title) {
-        <article class="service-card">
-          <div class="service-icon">{{ service.icon }}</div>
-
-          <h3>{{ service.title }}</h3>
-
-          <p>{{ service.description }}</p>
-
-          <a href="#contact">Enquire Now →</a>
-        </article>
-        }
-      </div>
-    </div>
-  </section>
-
-  <!-- CALL TO ACTION -->
-  <section class="cta">
-    <div class="container cta-content">
-      <div>
-        <span class="eyebrow">LET'S CONNECT</span>
-
-        <h2>Need assistance with your business services?</h2>
-
-        <p>
-          Get in touch with Marshida Internet Services.
-        </p>
-      </div>
-
-      <a href="#contact" class="btn white-btn">
-        Contact Us →
-      </a>
-    </div>
-  </section>
-
-  <!-- CONTACT US - TWO BRANCHES -->
-  <section class="section contact" id="contact">
-    <div class="container">
-      <div class="section-heading">
-        <span class="eyebrow">VISIT OUR OFFICES</span>
-
-        <h2>Contact Us</h2>
-
-        <p>
-          Visit either of our branches in Al Murar, Deira, Dubai.
-        </p>
-      </div>
-
-      <div class="branch-grid">
-
-        <!-- MAIN BRANCH -->
-        <article class="branch-card main-branch">
-          <span class="branch-label">MAIN BRANCH</span>
-
-          <h3>Marshida Internet Services LLC</h3>
-
-          <div class="branch-detail">
-            <span>📍</span>
-            <div>
-              <strong>Address</strong>
-              <p>Al Murar, Deira, Dubai, United Arab Emirates</p>
-            </div>
-          </div>
-
-          <div class="branch-detail">
-            <span>☎️</span>
-            <div>
-              <strong>Phone</strong>
-              <p>
-                <a href="tel:+97143217842">04-3217842</a>
-              </p>
-            </div>
-          </div>
-
-          <div class="branch-detail">
-            <span>📠</span>
-            <div>
-              <strong>Fax</strong>
-              <p>04-2974757</p>
-            </div>
-          </div>
-
-          <div class="branch-detail">
-            <span>📱</span>
-            <div>
-              <strong>Mobile</strong>
-              <p>
-                <a href="tel:+971509448655">050 9448655</a><br>
-                <a href="tel:+971509171918">050 9171918</a><br>
-              </p>
-            </div>
-          </div>
-
-          <div class="branch-detail">
-            <span>✉️</span>
-            <div>
-              <strong>Email</strong>
-              <p>
-                <a href="mailto:marshidanet@gmail.com">
-                  marshidanet@gmail.com
-                </a>
-              </p>
-            </div>
-          </div>
-        </article>
-
-        <!-- SECOND BRANCH -->
-        <article class="branch-card second-branch">
-          <span class="branch-label">SECOND BRANCH</span>
-
-          <h3>Marshida Typing &amp; Photocopying Services</h3>
-
-          <div class="branch-detail">
-            <span>📍</span>
-            <div>
-              <strong>Address</strong>
-              <p>Al Murar, Deira, Dubai, United Arab Emirates</p>
-            </div>
-          </div>
-
-          <div class="branch-detail">
-            <span>☎️</span>
-            <div>
-              <strong>Phone</strong>
-              <p>
-                <a href="tel:+97142596151">04-2898612</a>
-              </p>
-            </div>
-          </div>
-
-          <div class="branch-detail">
-            <span>📠</span>
-            <div>
-              <strong>Fax</strong>
-              <p>04-2596151</p>
-            </div>
-          </div>
-
-          <div class="branch-detail">
-            <span>📱</span>
-            <div>
-              <strong>Mobile</strong>
-              <p>
-                <a href="tel:+971509448655">050 9448655</a><br>
-                <a href="tel:+971507002442">050 7002442</a>
-              </p>
-            </div>
-          </div>
-
-          <div class="branch-detail">
-            <span>✉️</span>
-            <div>
-              <strong>Email</strong>
-              <p>
-                <a href="mailto:marshidanet@gmail.com">
-                  marshidanet@gmail.com
-                </a>
-              </p>
-            </div>
-          </div>
-        </article>
-
-      </div>
-    </div>
-  </section>
-</main>
+  </div>
+</section>
 
 <!-- FOOTER -->
-<footer class="footer">
+<footer class="site-footer">
+
   <div class="container footer-content">
-    <a class="logo footer-logo" href="#home">
-      <img src="marshida-logo.png" alt="Marshida Internet Services" class="brand-logo">
-    </a>
 
-    <p>
-      © 2026 Marshida Internet Services. All rights reserved.
-    </p>
+    <div class="footer-brand">
+      <h2>Uptodate <span>Trading FZE</span></h2>
+      <p>
+        Connecting Global Markets. Delivering Quality. Building Trust.
+      </p>
+    </div>
 
-    <a href="#home">Back to top ↑</a>
+    <div class="footer-links">
+      <h3>Quick Links</h3>
+      <a href="#home">Home</a>
+      <a href="#about">About Us</a>
+      <a href="#leadership">Leadership</a>
+      <a href="#products">Products</a>
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+    </div>
+
+    <div class="footer-contact">
+      <h3>Contact Information</h3>
+      <p>Hamriyah Free Zone, Sharjah, UAE</p>
+      <a href="tel:+971555024099">+971 55 502 4099</a>
+      <a href="mailto:dawitimporter@yahoo.com">
+        dawitimporter@yahoo.com
+      </a>
+    </div>
+
   </div>
+
+  <div class="footer-bottom">
+    <div class="container">
+      <p>© 2026 Uptodate Trading FZE. All Rights Reserved.</p>
+      <p>Connecting Global Markets.</p>
+    </div>
+  </div>
+
 </footer>
+
+<!-- FLOATING WHATSAPP -->
+<a
+  href="https://wa.me/971555024099"
+  class="whatsapp-float"
+  target="_blank"
+  rel="noopener noreferrer"
+  aria-label="Chat with us on WhatsApp">
+  WA
+</a>
