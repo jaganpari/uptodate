@@ -6,7 +6,7 @@
   },
   "newProjectRoot": "projects",
   "projects": {
-    "marshida": {
+    "uptodate": {
       "projectType": "application",
       "schematics": {
         "@schematics/angular:component": {
@@ -61,10 +61,10 @@
           "builder": "@angular/build:dev-server",
           "configurations": {
             "production": {
-              "buildTarget": "marshida:build:production"
+              "buildTarget": "uptodate:build:production"
             },
             "development": {
-              "buildTarget": "marshida:build:development"
+              "buildTarget": "uptodate:build:development"
             }
           },
           "defaultConfiguration": "development"
