@@ -1,5 +1,5 @@
 
-name: Deploy Marshida to GitHub Pages
+name: Deploy Uptodate to GitHub Pages
 
 on:
   push:
@@ -38,7 +38,7 @@ jobs:
       - name: Upload build artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: dist/marshida/browser
+          path: dist/uptodate/browser
 
   deploy:
     environment:
