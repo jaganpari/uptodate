@@ -1,3 +1,4 @@
+
 :host {
   display: block;
   --primary: #15396f;
@@ -45,7 +46,9 @@ a {
   margin-bottom: 16px;
 }
 
-/* HEADER */
+/* =========================
+   HEADER
+========================= */
 
 .site-header {
   position: sticky;
@@ -69,22 +72,15 @@ a {
   align-items: center;
   gap: 12px;
   flex-shrink: 0;
+  text-decoration: none;
 }
 
-.brand-icon {
-  width: 48px;
-  height: 48px;
-  display: grid;
-  place-items: center;
-  border-radius: 12px;
-  background: var(--primary);
-  color: var(--white);
-  border-bottom: 4px solid var(--secondary);
-
-  span {
-    font-size: 20px;
-    font-weight: 900;
-  }
+.brand-logo {
+  width: 62px;
+  height: 62px;
+  display: block;
+  object-fit: contain;
+  flex-shrink: 0;
 }
 
 .brand-text {
@@ -134,7 +130,9 @@ a {
   }
 }
 
-/* MOBILE MENU */
+/* =========================
+   MOBILE MENU
+========================= */
 
 .menu-toggle {
   display: none;
@@ -175,7 +173,9 @@ a {
   display: none;
 }
 
-/* BUTTONS */
+/* =========================
+   BUTTONS
+========================= */
 
 .btn {
   display: inline-flex;
@@ -219,7 +219,9 @@ a {
   }
 }
 
-/* HERO */
+/* =========================
+   HERO
+========================= */
 
 .hero {
   min-height: 620px;
@@ -370,7 +372,9 @@ a {
   right: 0;
 }
 
-/* SECTION HEADINGS */
+/* =========================
+   SECTION HEADINGS
+========================= */
 
 .section-heading {
   text-align: center;
@@ -394,7 +398,9 @@ a {
   }
 }
 
-/* ABOUT US */
+/* =========================
+   ABOUT US
+========================= */
 
 .about-section {
   background: #ffffff;
@@ -479,7 +485,9 @@ a {
   }
 }
 
-/* LEADERSHIP */
+/* =========================
+   LEADERSHIP
+========================= */
 
 .leadership-section {
   padding-top: 55px;
@@ -575,7 +583,9 @@ a {
   font-weight: 800;
 }
 
-/* PRODUCTS */
+/* =========================
+   PRODUCTS
+========================= */
 
 .products-section {
   background: var(--light);
@@ -659,7 +669,9 @@ a {
   font-weight: 900;
 }
 
-/* SERVICES */
+/* =========================
+   SERVICES
+========================= */
 
 .services-section {
   background: var(--white);
@@ -699,7 +711,9 @@ a {
   font-size: 35px;
 }
 
-/* CALL TO ACTION */
+/* =========================
+   CALL TO ACTION
+========================= */
 
 .cta-section {
   padding: 65px 0;
@@ -726,7 +740,9 @@ a {
   }
 }
 
-/* CONTACT */
+/* =========================
+   CONTACT
+========================= */
 
 .contact-section {
   background: var(--light);
@@ -815,7 +831,9 @@ a {
   }
 }
 
-/* FOOTER */
+/* =========================
+   FOOTER
+========================= */
 
 .site-footer {
   background: #091c37;
@@ -831,12 +849,13 @@ a {
 }
 
 .footer-brand {
-  h2 {
-    font-size: 26px;
-
-    span {
-      color: var(--secondary);
-    }
+  .footer-logo {
+    display: block;
+    width: 190px;
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+    margin-bottom: 15px;
   }
 
   p {
@@ -889,7 +908,9 @@ a {
   }
 }
 
-/* FLOATING WHATSAPP */
+/* =========================
+   FLOATING WHATSAPP
+========================= */
 
 .whatsapp-float {
   position: fixed;
@@ -913,7 +934,9 @@ a {
   }
 }
 
-/* RESPONSIVE: TABLET AND SMALL DESKTOP */
+/* =========================
+   TABLET AND SMALL DESKTOP
+========================= */
 
 @media (max-width: 1100px) {
   .desktop-nav {
@@ -930,6 +953,11 @@ a {
 
   .header-btn {
     padding: 11px 14px;
+  }
+
+  .brand-logo {
+    width: 52px;
+    height: 52px;
   }
 
   .hero-content {
@@ -950,7 +978,9 @@ a {
   }
 }
 
-/* RESPONSIVE: MOBILE NAVIGATION */
+/* =========================
+   MOBILE NAVIGATION
+========================= */
 
 @media (max-width: 900px) {
   .header-content {
@@ -1024,7 +1054,9 @@ a {
   }
 }
 
-/* RESPONSIVE: TABLET AND MOBILE CONTENT */
+/* =========================
+   TABLET AND MOBILE CONTENT
+========================= */
 
 @media (max-width: 768px) {
   .section {
@@ -1136,7 +1168,9 @@ a {
   }
 }
 
-/* RESPONSIVE: SMALL MOBILE */
+/* =========================
+   SMALL MOBILE
+========================= */
 
 @media (max-width: 480px) {
   .container {
@@ -1144,12 +1178,12 @@ a {
   }
 
   .brand {
-    gap: 9px;
+    gap: 8px;
   }
 
-  .brand-icon {
-    width: 40px;
-    height: 40px;
+  .brand-logo {
+    width: 45px;
+    height: 45px;
   }
 
   .brand-text h1 {
@@ -1158,6 +1192,7 @@ a {
 
   .brand-text span {
     font-size: 9px;
+    letter-spacing: 2px;
   }
 
   .hero-text h2 {
@@ -1206,6 +1241,10 @@ a {
 
   .footer-brand {
     grid-column: auto;
+  }
+
+  .footer-logo {
+    width: 170px;
   }
 
   .footer-bottom > .container {
